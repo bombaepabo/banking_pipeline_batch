@@ -1,0 +1,30 @@
+[0m15:08:28.316034 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f3c09e70830>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f3c0b9a8910>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f3c09720e10>]}
+
+
+============================== 15:08:28.318728 | 9472be68-e733-4762-92ec-fe301b9f42bf ==============================
+[0m15:08:28.318728 [info ] [MainThread]: Running with dbt=1.11.8
+[0m15:08:28.319100 [debug] [MainThread]: running dbt with arguments {'target_path': 'None', 'profiles_dir': '/home/phakkhabom/.dbt', 'send_anonymous_usage_stats': 'True', 'no_print': 'None', 'log_format': 'default', 'use_colors': 'True', 'partial_parse': 'True', 'use_experimental_parser': 'False', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'introspect': 'True', 'cache_selected_only': 'False', 'log_cache_events': 'False', 'write_json': 'True', 'invocation_command': 'dbt init banking_dbt', 'empty': 'None', 'indirect_selection': 'eager', 'static_parser': 'True', 'version_check': 'True', 'log_path': 'logs', 'fail_fast': 'False', 'quiet': 'False', 'debug': 'False', 'warn_error': 'None', 'printer_width': '80'}
+[0m15:08:28.326094 [debug] [MainThread]: Starter project path: /home/phakkhabom/banking-data-platform/.venv/lib/python3.13/site-packages/dbt/include/starter_project
+[0m15:08:28.330907 [info ] [MainThread]: 
+Your new dbt project "banking_dbt" was created!
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m15:08:28.331216 [info ] [MainThread]: Setting up your profile.
+[0m15:10:14.537015 [info ] [MainThread]: Profile banking_dbt written to /home/phakkhabom/.dbt/profiles.yml using target's profile_template.yml and your supplied values. Run 'dbt debug' to validate the connection.
+[0m15:10:14.537833 [debug] [MainThread]: Resource report: {"command_name": "init", "command_success": true, "command_wall_clock_time": 106.2803, "process_in_blocks": "20264", "process_kernel_time": 0.091958, "process_mem_max_rss": "108340", "process_out_blocks": "88", "process_user_time": 0.868499}
+[0m15:10:14.538214 [debug] [MainThread]: Command `dbt init` succeeded at 15:10:14.538138 after 106.28 seconds
+[0m15:10:14.538470 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f3c08e5a650>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f3c0a412e70>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f3c08e4f130>]}
+[0m15:10:14.538777 [debug] [MainThread]: Flushing usage events
+[0m15:10:15.601339 [debug] [MainThread]: An error was encountered while trying to flush usage events

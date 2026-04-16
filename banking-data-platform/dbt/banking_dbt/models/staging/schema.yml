@@ -1,0 +1,15 @@
+version: 2
+
+models:
+  - name: stg_transactions
+    columns:
+      - name: account_id
+        tests:
+          - not_null
+
+  - name: agg_daily_spending
+    columns:
+      - name: id
+        tests:
+          - not_null
+          - unique
